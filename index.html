@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <title>Web Player: Music for everyone</title>
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left ">
+            <div class="close">
+                <img class="close invert" src="close.svg" alt="close">
+            </div>
+            <div class="home  rounded bg-grey m-1 p-1">
+                <div class="logo"><img class="invert" src="logo.svg" alt="log" style="width: 100px;">Spotify</div>
+                <ul>
+                    <li><img class="invert" src="home.svg" alt="home">Home</li>
+                    <li><img class="invert" src="search.svg" alt="home">Search</li>
+
+                </ul>
+            </div>
+            <div class="library bg-grey rounded m-1 p-1">
+                <div class="heading ">
+                    <h2>
+                        Your Library
+
+                    </h2>
+                </div>
+                <div class="songlist">
+                    <ul>
+
+                    </ul>
+                </div>
+                <div class="footer">
+                    <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Centre</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/privacy-policy/"><span>Privacy Policy</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/"><span>About Us</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="right bg-grey rounded">
+            <div class="header">
+                <div class="nav">
+                    <div class="flex ustify-center item-center" style="gap: 14px;">
+                        <img width="30px" class="invert hamburger" src="hamburger.svg" alt="hamberger">
+                        <img class="invert" src="left.svg" alt="Left">
+                        <img class="invert" src="right.svg" alt="Right">
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="signupbtn"><a
+                            href="https://www.spotify.com/jp/signup?forward_url=https%3A%2F%2Fopen.spotify.com%2F__noul__%2F">Sign
+                            up</a></button>
+                    <button class="loginbtn"><a
+                            href="https://accounts.spotify.com/en-GB/login?continue=https%3A%2F%2Fopen.spotify.com%2F__noul__%2F">Log
+                            in</a></button>
+                </div>
+            </div>
+            <div class="spotify-playlist ">
+                <h1>Song Folder Playlists</h1>
+
+                <div class="cardContainer">
+
+                    <div data-folder="cs" class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+
+                        <img src="https://i.scdn.co/image/ab67616d00001e0237624412a125715f02c58151" alt="">
+                        <h2>Tere Liye</h2>
+                        <p>Atif Aslam,
+                            Shreya Ghoshal
+                        </p>
+
+                    </div>
+
+                    <div data-folder="ncs" class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+
+                        <img src="https://i.scdn.co/image/ab67616d00001e0237624412a125715f02c58151" alt="">
+                        <h2>Tere Liye</h2>
+                        <p>Atif Aslam,
+                            Shreya Ghoshal
+                        </p>
+
+                    </div>
+
+                    <div data-folder="ncs" class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+
+                        <img src="rajasab.jpeg" alt="">
+                        <h2>Tere Liye</h2>
+                        <p>Atif Aslam,
+                            Shreya Ghoshal
+                        </p>
+
+                    </div>
+
+                </div>
+                <div class="playbar">
+                    <div class="seekbar">
+                        <div class="circle">
+
+                        </div>
+                    </div>
+                    <div class="abovebar">
+                        <div class="songinfo"></div>
+                        <div class="songbuttons">
+                            <img id="previous" src="prev.svg" alt="prev">
+                            <img id="play" src="playlist.svg" alt="prev">
+                            <img id="next" src="next.svg" alt="prev">
+                        </div>
+                        <div class="timevol">
+
+                            <div class="songtime"></div>
+                            <div class="volume"><img width="25" src="volume-high.svg" alt="Hight Volume">
+
+                                <div class="range">
+                                    <input type="range" name="volume" class="invert">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="sript.js"></script>
+</body>
+
+</html>
